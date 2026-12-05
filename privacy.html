@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pahunch privacy policy</title>
+<style>
+  :root { --bg: #ffffff; --ink: #16211d; --soft: #4a5753; --accent: #0b6e4f; --line: #dde6e2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111816; --ink: #ecf2ef; --soft: #9fb0aa; --accent: #5ed3a6; --line: #26332f; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+  p, li { color: var(--ink); }
+  .meta { color: var(--soft); margin: 0 0 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--soft); font-weight: 600; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Pahunch privacy policy</h1>
+<p class="meta">Last updated: 5 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal, India ·
+Contact: <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a></p>
+
+<p>Pahunch is an electric-vehicle trip planner for the Tata Curvv.ev. It works on your phone and on Android Auto.
+This policy explains what data the app uses, why, who it is shared with, and how you can delete it.
+Pahunch has no ads, no analytics and no tracking, and it never sells data. Pahunch is not made by or affiliated with
+Tata Motors.</p>
+
+<h2>Data the app uses</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td>Precise and approximate location</td>
+<td>Start trips from where you are, guide you turn by turn, follow your battery live, find chargers near you.</td>
+<td>Sent to Google Maps Platform and Google's Navigation SDK to work out routes and chargers. Your trip history is kept
+on your phone.</td></tr>
+<tr><td>Location during a live trip or "Just drive"</td>
+<td>While a trip or a drive is running, Pahunch keeps following your position with a visible notification (an Android
+foreground service), also when the phone screen is off, so guidance and battery tracking don't stop. It stops when the
+trip or drive ends. Pahunch does not use location in the background at other times.</td>
+<td>As above.</td></tr>
+<tr><td>Car data through Android Auto (battery %, range, speed, odometer, car model)</td>
+<td>Correct the battery estimate, measure charging speed, start and end drives automatically. Only on cars that share
+it, and only with your permission.</td>
+<td>Kept on your phone (and in your own backup, below). Not sent to the developer.</td></tr>
+<tr><td>Places you search and your trips (destination, stops)</td>
+<td>Plan routes and find chargers.</td>
+<td>Search words and coordinates are sent to Google Maps Platform. Trips are kept on your phone.</td></tr>
+<tr><td>Photos and screenshots you choose (dashboard, charging receipt)</td>
+<td>Read the battery %, range, odometer or price from the picture, only when you take or pick one.</td>
+<td>Sent to Google's Gemini API to be read, then deleted from the app.</td></tr>
+<tr><td>Questions you type to the in-app assistant</td>
+<td>Answer your question about the trip. The assistant receives your question and the trip figures it needs (for
+example battery and distance left).</td>
+<td>Sent to Google's Gemini API.</td></tr>
+<tr><td>Charger names and public reviews</td>
+<td>A short "is it working?" summary of public reviews of a charger.</td>
+<td>Charger name, location and public review text are sent to Google's Gemini API. No personal data.</td></tr>
+<tr><td>Google account (only if you turn on backup)</td>
+<td>Back up your trips, charging log, settings and learned car data.</td>
+<td>A private app folder in <em>your own</em> Google Drive. Your email is shown in the app and kept on your phone.</td></tr>
+<tr><td>Diagnostics / problem report</td>
+<td>Help fix problems. The app keeps a short technical log (screens, errors, timings) on your phone.</td>
+<td>Never sent automatically. Only if you tap Share and choose where to send it.</td></tr>
+</table>
+<p>Pahunch does not use the microphone or record audio, and does not access your contacts, photos library (other than
+a picture you pick), messages or files.</p>
+
+<h2>Who it is shared with</h2>
+<p>Only with the services that make the app work, which process it to provide those features:</p>
+<ul>
+<li>Google Maps Platform (maps, routes, places, elevation, weather) and the Google Navigation SDK
+  (<a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
+<li>Google Gemini API, for the photo reading, the assistant and review summaries described above.</li>
+<li>Open Charge Map (charger listings): receives the area you are searching in, not who you are.</li>
+<li>Google Drive, only if you turn on backup, inside your own account.</li>
+</ul>
+<p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own and the developer does not
+receive your location, trips or car data.</p>
+
+<h2>How long it is kept</h2>
+<ul>
+<li>On your phone: until you delete it in the app, clear the app's storage, or uninstall Pahunch. The trip history keeps
+your most recent trips; the charging log keeps up to 300 sessions.</li>
+<li>Your Drive backup: until you delete it (Google Drive › Settings › Manage apps › Pahunch › Delete hidden app data)
+or turn backup off.</li>
+<li>Google's services keep data they receive according to Google's own policies.</li>
+</ul>
+
+<h2>Your choices and deleting your data</h2>
+<ul>
+<li>You can deny or remove location, car-data and notification permissions in Android settings at any time. Trip
+planning from a typed starting point still works without location.</li>
+<li>Delete everything on the phone: Android Settings › Apps › Pahunch › Storage › Clear storage, or uninstall.</li>
+<li>Delete the backup: sign out in the app (My car › Account and backup), then remove Pahunch's hidden data in Google
+Drive as above, and remove Pahunch's access at <a href="https://myaccount.google.com/permissions">your Google
+Account</a>. Android's own device backup may also keep a copy in your Google account.</li>
+<li>Or email <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a> with "Delete my data" and we will help
+within 30 days. As the developer holds no copy of your data, this means guiding you through the steps above.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Pahunch is meant for drivers and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted here with a new date.</p>
+</main>
+</body>
+</html>
