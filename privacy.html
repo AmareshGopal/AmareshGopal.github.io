@@ -22,21 +22,23 @@
 <body>
 <main>
 <h1>Pahunch privacy policy</h1>
-<p class="meta">Last updated: 5 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal, India ·
+<p class="meta">Last updated: 11 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
 Contact: <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a></p>
 
 <p>Pahunch is an electric-vehicle trip planner for the Tata Curvv.ev. It works on your phone and on Android Auto.
 This policy explains what data the app uses, why, who it is shared with, and how you can delete it.
-Pahunch has no ads, no analytics and no tracking, and it never sells data. Pahunch is not made by or affiliated with
-Tata Motors.</p>
+Pahunch's own code has no ads, no analytics and no tracking, and Pahunch never sells data. The Google map and
+navigation software built into the app does send Google some technical data of its own (see "Google's map and
+navigation software" below). Pahunch is not made by or affiliated with Tata Motors.</p>
 
 <h2>Data the app uses</h2>
 <table>
 <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
 <tr><td>Precise and approximate location</td>
 <td>Start trips from where you are, guide you turn by turn, follow your battery live, find chargers near you.</td>
-<td>Sent to Google Maps Platform and Google's Navigation SDK to work out routes and chargers. Your trip history is kept
-on your phone.</td></tr>
+<td>Sent to Google Maps Platform and Google's Navigation SDK to work out routes and chargers. The area you are in or
+searching is also sent to Open Charge Map (charger listings) and, while driving, the stretch of road ahead to
+OpenStreetMap's Overpass service (road signs ahead). Your trip history is kept on your phone.</td></tr>
 <tr><td>Location during a live trip or "Just drive"</td>
 <td>While a trip or a drive is running, Pahunch keeps following your position with a visible notification (an Android
 foreground service), also when the phone screen is off, so guidance and battery tracking don't stop. It stops when the
@@ -52,13 +54,15 @@ it, and only with your permission.</td>
 <tr><td>Photos and screenshots you choose (dashboard, charging receipt)</td>
 <td>Read the battery %, range, odometer or price from the picture, only when you take or pick one.</td>
 <td>Sent to Google's Gemini API to be read, then deleted from the app.</td></tr>
-<tr><td>Questions you type to the in-app assistant</td>
-<td>Answer your question about the trip. The assistant receives your question and the trip figures it needs (for
-example battery and distance left).</td>
-<td>Sent to Google's Gemini API.</td></tr>
-<tr><td>Charger names and public reviews</td>
-<td>A short "is it working?" summary of public reviews of a charger.</td>
-<td>Charger name, location and public review text are sent to Google's Gemini API. No personal data.</td></tr>
+<tr><td>Road signs ahead (stop signs, speed breakers, speed limits)</td>
+<td>Warn you about them while you drive.</td>
+<td>The coordinates of the road just ahead are sent to OpenStreetMap's public Overpass service. Not who you are.</td></tr>
+<tr><td>Google's map and navigation software (Maps SDK and Navigation SDK)</td>
+<td>Show the map and guide you. Google's software collects, by itself: crash reports and stack traces, device details
+(model, Android version), an app-usage identifier that resets regularly, your IP address, location, and how you use the
+navigation screen (for example panning and zooming).</td>
+<td>Sent to Google and handled under the <a href="https://policies.google.com/privacy">Google privacy policy</a>.
+Pahunch itself does not receive it.</td></tr>
 <tr><td>Google account (only if you turn on backup)</td>
 <td>Back up your trips, charging log, settings and learned car data.</td>
 <td>A private app folder in <em>your own</em> Google Drive. Your email is shown in the app and kept on your phone.</td></tr>
@@ -74,8 +78,9 @@ a picture you pick), messages or files.</p>
 <ul>
 <li>Google Maps Platform (maps, routes, places, elevation, weather) and the Google Navigation SDK
   (<a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
-<li>Google Gemini API, for the photo reading, the assistant and review summaries described above.</li>
+<li>Google Gemini API, only to read the photos you choose (dashboard, charging receipt) as described above.</li>
 <li>Open Charge Map (charger listings): receives the area you are searching in, not who you are.</li>
+<li>OpenStreetMap's Overpass service (road signs ahead): receives the coordinates of the road ahead, not who you are.</li>
 <li>Google Drive, only if you turn on backup, inside your own account.</li>
 </ul>
 <p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own and the developer does not
