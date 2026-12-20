@@ -22,7 +22,7 @@
 <body>
 <main>
 <h1>Pahunch privacy policy</h1>
-<p class="meta">Last updated: 11 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
+<p class="meta">Last updated: 20 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
 Contact: <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a></p>
 
 <p>Pahunch is an electric-vehicle trip planner for the Tata Curvv.ev. It works on your phone and on Android Auto.
@@ -82,9 +82,35 @@ a picture you pick), messages or files.</p>
 <li>Open Charge Map (charger listings): receives the area you are searching in, not who you are.</li>
 <li>OpenStreetMap's Overpass service (road signs ahead): receives the coordinates of the road ahead, not who you are.</li>
 <li>Google Drive, only if you turn on backup, inside your own account.</li>
+<li>Google Firebase Crashlytics, only for problem reports you choose to send (see below).</li>
 </ul>
-<p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own and the developer does not
-receive your location, trips or car data.</p>
+<p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own, and the developer does not
+receive your location, trips or car data. The only information the developer receives is a problem report you
+choose to send, and automatic copy-protection alerts, both described next.</p>
+
+<h2>Problem reports (only if you send them)</h2>
+<p>If Pahunch crashes or freezes, a report is kept on your phone and nothing is sent automatically. Next time you open
+the app, Pahunch asks whether to send it; you can also send one any time from My car &rsaquo; Report a problem. A report
+you send contains the app version, your phone model, the Android version and the technical details of what failed (a
+stack trace), plus any note you add. It does <strong>not</strong> contain your location, your trips, your name or the
+data your car shares. Reports are handled by Google Firebase Crashlytics
+(<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>). Diagnostics you share
+yourself (My car &rsaquo; Diagnostics) are encrypted so that only the developer can read them.</p>
+
+<h2>Help improve Pahunch (optional, off unless you say yes)</h2>
+<p>Pahunch asks once whether you want to help improve it; you can change this any time in My car &rsaquo; Diagnostics.
+If you say yes, anonymous summaries are sent through Google Firebase Analytics: for each trip, the arrival battery %
+Pahunch predicted and the one you got, rounded distance, average speed, temperature, whether AC was on, the climb and
+your car model; for each charge, AC or DC, start and end %, minutes and the charging power measured at each battery
+level; and when you rate a public charger or report a problem with it, that charger's public listing id, its operator
+and your answer. Never your location, routes, place names, name or account, and no advertising ID. If you say no, none
+of this is sent and Firebase Analytics stays switched off.</p>
+
+<h2>Protecting the app</h2>
+<p>Pahunch checks whether a copy has been modified, re-signed or opened with reverse-engineering tools, which its terms
+do not allow. If it detects this, the copy stops working and an alert is sent to the developer. That alert contains only
+technical facts about the app copy (the reason, the signing certificate and the device build fingerprint); it contains
+nothing personal and no account information.</p>
 
 <h2>How long it is kept</h2>
 <ul>
