@@ -22,14 +22,14 @@
 <body>
 <main>
 <h1>Pahunch privacy policy</h1>
-<p class="meta">Last updated: 20 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
+<p class="meta">Last updated: 30 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
 Contact: <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a></p>
 
-<p>Pahunch is an electric-vehicle trip planner for the Tata Curvv.ev. It works on your phone and on Android Auto.
+<p>Pahunch is an electric-vehicle trip planner for electric cars in India. It works on your phone and on Android Auto.
 This policy explains what data the app uses, why, who it is shared with, and how you can delete it.
-Pahunch's own code has no ads, no analytics and no tracking, and Pahunch never sells data. The Google map and
+Pahunch has no ads and never sells data. Usage statistics are off unless you say yes (see "Help improve Pahunch"). The Google map and
 navigation software built into the app does send Google some technical data of its own (see "Google's map and
-navigation software" below). Pahunch is not made by or affiliated with Tata Motors.</p>
+navigation software" below). Pahunch is not made by or affiliated with any car maker.</p>
 
 <h2>Data the app uses</h2>
 <table>
@@ -50,13 +50,15 @@ it, and only with your permission.</td>
 <td>Kept on your phone (and in your own backup, below). Not sent to the developer.</td></tr>
 <tr><td>Places you search and your trips (destination, stops)</td>
 <td>Plan routes and find chargers.</td>
-<td>Search words and coordinates are sent to Google Maps Platform. Trips are kept on your phone.</td></tr>
-<tr><td>Photos and screenshots you choose (dashboard, charging receipt)</td>
+<td>Search words and coordinates are sent to Google Maps Platform or, when Google's search isn't available, to Photon
+(photon.komoot.io, an OpenStreetMap search). Trips are kept on your phone.</td></tr>
+<tr><td>Photos, screenshots and bills you choose (dashboard, charging receipt or bill)</td>
 <td>Read the battery %, range, odometer or price from the picture, only when you take or pick one.</td>
 <td>Sent to Google's Gemini API to be read, then deleted from the app.</td></tr>
 <tr><td>Road signs ahead (stop signs, speed breakers, speed limits)</td>
 <td>Warn you about them while you drive.</td>
-<td>The coordinates of the road just ahead are sent to OpenStreetMap's public Overpass service. Not who you are.</td></tr>
+<td>The coordinates of the road just ahead are sent to public Overpass servers for OpenStreetMap (overpass-api.de,
+overpass.kumi.systems, overpass.private.coffee). Not who you are.</td></tr>
 <tr><td>Google's map and navigation software (Maps SDK and Navigation SDK)</td>
 <td>Show the map and guide you. Google's software collects, by itself: crash reports and stack traces, device details
 (model, Android version), an app-usage identifier that resets regularly, your IP address, location, and how you use the
@@ -66,23 +68,32 @@ Pahunch itself does not receive it.</td></tr>
 <tr><td>Google account (only if you turn on backup)</td>
 <td>Back up your trips, charging log, settings and learned car data.</td>
 <td>A private app folder in <em>your own</em> Google Drive. Your email is shown in the app and kept on your phone.</td></tr>
+<tr><td>Google Maps Timeline or saved places file (only if you import one)</td>
+<td>Find the places you drive to often, and let you search your places by name.</td>
+<td>Read on your phone. The places found (name, position, number of visits) are kept only there, until you tap "Forget what came from Google Maps". To name a spot, its position goes to your phone's own place lookup (Google).</td></tr>
+<tr><td>Purchases (Pahunch Pro)</td>
+<td>Know whether Pro is active.</td>
+<td>Google Play handles the payment. Pahunch asks Google Play on your phone and never sees your card details.</td></tr>
 <tr><td>Diagnostics / problem report</td>
 <td>Help fix problems. The app keeps a short technical log (screens, errors, timings) on your phone.</td>
 <td>Never sent automatically. Only if you tap Share and choose where to send it.</td></tr>
 </table>
 <p>Pahunch does not use the microphone or record audio, and does not access your contacts, photos library (other than
-a picture you pick), messages or files.</p>
+a picture or file you pick), messages or files.</p>
 
 <h2>Who it is shared with</h2>
 <p>Only with the services that make the app work, which process it to provide those features:</p>
 <ul>
 <li>Google Maps Platform (maps, routes, places, elevation, weather) and the Google Navigation SDK
   (<a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
-<li>Google Gemini API, only to read the photos you choose (dashboard, charging receipt) as described above.</li>
+<li>Google Gemini API, to read the photos and bills you choose, and to sum up public charger reviews, places to eat and road news.</li>
 <li>Open Charge Map (charger listings): receives the area you are searching in, not who you are.</li>
-<li>OpenStreetMap's Overpass service (road signs ahead): receives the coordinates of the road ahead, not who you are.</li>
+<li>Photon by Komoot (place search when Google's isn't available): receives your search words and the area.</li>
+<li>Public Overpass servers for OpenStreetMap (road signs ahead): receive the coordinates of the road ahead, not who you are.</li>
 <li>Google Drive, only if you turn on backup, inside your own account.</li>
 <li>Google Firebase Crashlytics, only for problem reports you choose to send (see below).</li>
+<li>Google Firebase Analytics, only if you said yes to helping improve Pahunch (see below).</li>
+<li>Google Play, for purchases and app updates.</li>
 </ul>
 <p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own, and the developer does not
 receive your location, trips or car data. The only information the developer receives is a problem report you
@@ -95,7 +106,7 @@ you send contains the app version, your phone model, the Android version and the
 stack trace), plus any note you add. It does <strong>not</strong> contain your location, your trips, your name or the
 data your car shares. Reports are handled by Google Firebase Crashlytics
 (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>). Diagnostics you share
-yourself (My car &rsaquo; Diagnostics) are encrypted so that only the developer can read them.</p>
+yourself (My car &rsaquo; Diagnostics) go only to the person or app you choose; look at them before you send them.</p>
 
 <h2>Help improve Pahunch (optional, off unless you say yes)</h2>
 <p>Pahunch asks once whether you want to help improve it; you can change this any time in My car &rsaquo; Diagnostics.
