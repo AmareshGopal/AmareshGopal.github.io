@@ -22,7 +22,7 @@
 <body>
 <main>
 <h1>Pahunch privacy policy</h1>
-<p class="meta">Last updated: 30 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
+<p class="meta">Last updated: 31 December 2026 · App: Pahunch (package in.pahunch.ev) · Developer: Amaresh Gopal ·
 Contact: <a href="mailto:amaresh2001@gmail.com">amaresh2001@gmail.com</a></p>
 
 <p>Pahunch is an electric-vehicle trip planner for electric cars in India. It works on your phone and on Android Auto.
@@ -42,12 +42,13 @@ OpenStreetMap's Overpass service (road signs ahead). Your trip history is kept o
 <tr><td>Location during a live trip or "Just drive"</td>
 <td>While a trip or a drive is running, Pahunch keeps following your position with a visible notification (an Android
 foreground service), also when the phone screen is off, so guidance and battery tracking don't stop. It stops when the
-trip or drive ends. Pahunch does not use location in the background at other times.</td>
+trip or drive ends. Just drive can start by itself: only when Android Auto is connected, Pahunch is open on the car screen and the car
+is moving. You can turn this off in the app's Settings ("Start Just drive by itself"). Pahunch does not use location in the background at other times.</td>
 <td>As above.</td></tr>
 <tr><td>Car data through Android Auto (battery %, range, speed, odometer, car model)</td>
 <td>Correct the battery estimate, measure charging speed, start and end drives automatically. Only on cars that share
 it, and only with your permission.</td>
-<td>Kept on your phone (and in your own backup, below). Not sent to the developer.</td></tr>
+<td>Kept on your phone (and in your own backup, below). Not sent to the developer, except the rounded, anonymous summaries described under "Help improve Pahunch", and only if you say yes to them.</td></tr>
 <tr><td>Places you search and your trips (destination, stops)</td>
 <td>Plan routes and find chargers.</td>
 <td>Search words and coordinates are sent to Google Maps Platform or, when Google's search isn't available, to Photon
@@ -76,7 +77,7 @@ Pahunch itself does not receive it.</td></tr>
 <td>Google Play handles the payment. Pahunch asks Google Play on your phone and never sees your card details.</td></tr>
 <tr><td>Diagnostics / problem report</td>
 <td>Help fix problems. The app keeps a short technical log (screens, errors, timings) on your phone.</td>
-<td>Never sent automatically. Only if you tap Share and choose where to send it.</td></tr>
+<td>Never sent automatically. Only if you tap Send on a problem report, or tap Share and choose where to send it.</td></tr>
 </table>
 <p>Pahunch does not use the microphone or record audio, and does not access your contacts, photos library (other than
 a picture or file you pick), messages or files.</p>
@@ -86,7 +87,7 @@ a picture or file you pick), messages or files.</p>
 <ul>
 <li>Google Maps Platform (maps, routes, places, elevation, weather) and the Google Navigation SDK
   (<a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
-<li>Google Gemini API, to read the photos and bills you choose, and to sum up public charger reviews, places to eat and road news.</li>
+<li>Google Gemini API, only to read the photos and bills you choose.</li>
 <li>Open Charge Map (charger listings): receives the area you are searching in, not who you are.</li>
 <li>Photon by Komoot (place search when Google's isn't available): receives your search words and the area.</li>
 <li>Public Overpass servers for OpenStreetMap (road signs ahead): receive the coordinates of the road ahead, not who you are.</li>
@@ -97,16 +98,18 @@ a picture or file you pick), messages or files.</p>
 </ul>
 <p>Data is sent over encrypted connections (HTTPS). Pahunch has no server of its own, and the developer does not
 receive your location, trips or car data. The only information the developer receives is a problem report you
-choose to send, and automatic copy-protection alerts, both described next.</p>
+choose to send, the anonymous summaries if you said yes to them, and automatic copy-protection alerts, all described next.</p>
 
 <h2>Problem reports (only if you send them)</h2>
 <p>If Pahunch crashes or freezes, a report is kept on your phone and nothing is sent automatically. Next time you open
 the app, Pahunch asks whether to send it; you can also send one any time from My car &rsaquo; Report a problem. A report
 you send contains the app version, your phone model, the Android version and the technical details of what failed (a
-stack trace), plus any note you add. It does <strong>not</strong> contain your location, your trips, your name or the
+stack trace), a short log of what the app did just before, a random installation number made by Firebase, plus any note you add. It does <strong>not</strong> contain your location, your trips, your name or the
 data your car shares. Reports are handled by Google Firebase Crashlytics
 (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>). Diagnostics you share
-yourself (My car &rsaquo; Diagnostics) go only to the person or app you choose; look at them before you send them.</p>
+yourself (My car &rsaquo; Diagnostics) go only to the person or app you choose. They are more detailed and can include your car's readings and place
+or road names; look at them before you send them. If you report a problem with a public charger and tap Send, that charger's public listing id, its operator and the problem
+you chose are sent, also when "Help improve Pahunch" is off.</p>
 
 <h2>Help improve Pahunch (optional, off unless you say yes)</h2>
 <p>Pahunch asks once whether you want to help improve it; you can change this any time in My car &rsaquo; Diagnostics.
